@@ -1,0 +1,16 @@
+# Exécutables (les utilisateurs les téléchargent eux-mêmes)
+ffmpeg
+ffmpeg.exe
+
+# Fichiers macOS
+.DS_Store
+
+# Fichiers téléchargés
+*.mp4
+*.mp3
+*.m4a
+*.webm
+
+# Python
+__pycache__/
+*.pyc
